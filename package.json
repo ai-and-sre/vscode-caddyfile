@@ -2,7 +2,7 @@
 	"name": "caddyfile-syntax",
 	"displayName": "Caddyfile Syntax by Secunit",
 	"description": "Rich Caddyfile Syntax Highlighting for Visual Studio Code",
-	"version": "0.4.158",
+	"version": "0.4.159",
 	"license": "MIT",
 	"private": true,
 	"workspaces": [
@@ -145,7 +145,8 @@
 			"brace-expansion@<=5.0.7": ">=5.0.8",
 			"@azure/msal-node@>=5.0.0-beta.0 <7.1.0": ">=7.1.0",
 			"minimatch@<11.0.1": ">=11.0.1",
-			"glob@>=9.0.0 <=14.0.1": ">=14.0.2"
+			"glob@>=9.0.0 <=14.0.1": ">=14.0.2",
+			"glob@<=14.0.5": ">=14.0.6"
 		}
 	}
 }
