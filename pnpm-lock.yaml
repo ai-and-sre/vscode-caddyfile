@@ -642,7 +642,7 @@ packages:
       cockatiel: 3.2.1
       commander: 6.2.1
       form-data: 4.0.7
-      glob: 15.0.14
+      glob: 15.0.15
       hosted-git-info: 4.1.0
       jsonc-parser: 3.3.1
       leven: 3.1.0
@@ -1283,12 +1283,12 @@ packages:
       is-glob: 4.0.3
     dev: true
 
-  /glob@15.0.14:
-    resolution: {integrity: sha512-JkjkvDiWnQ5FkEJrS8ttopgKak3MZMshiBVQBEEiisSdiw1bcE8rGmAz/WkfLXNU9XljJwpWyqvZQIlyg5YTgw==}
+  /glob@15.0.15:
+    resolution: {integrity: sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==}
     engines: {node: 20 || >=22}
     dependencies:
       minimatch: 11.0.27
-      path-scurry: 4.1.5
+      path-scurry: 4.1.6
     dev: true
 
   /globby@11.1.0:
@@ -1779,8 +1779,8 @@ packages:
     engines: {node: '>=8'}
     dev: true
 
-  /path-scurry@4.1.5:
-    resolution: {integrity: sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==}
+  /path-scurry@4.1.6:
+    resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
     engines: {node: 20 || >=22}
     dev: true
 
@@ -1935,7 +1935,7 @@ packages:
     resolution: {integrity: sha512-l0OE8wL34P4nJH/H2ffoaniAokM2qSmrtXHmlpvYr5AVVX8msAyW0l8NVJFDxlSK4u3Uh/f41cQheDVdnYijwQ==}
     hasBin: true
     dependencies:
-      glob: 15.0.14
+      glob: 15.0.15
     dev: true
 
   /rimraf@6.1.6:
@@ -1943,7 +1943,7 @@ packages:
     engines: {node: 20 || >=22}
     hasBin: true
     dependencies:
-      glob: 15.0.14
+      glob: 15.0.15
       package-json-from-dist: 1.0.1
     dev: true
 
