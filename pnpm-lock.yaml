@@ -831,7 +831,7 @@ packages:
       css-what: 8.1.0
       domelementtype: 2.3.0
       domhandler: 5.0.3
-      domutils: 4.1.2
+      domutils: 4.2.0
     dev: true
 
   /cheerio@1.2.0:
@@ -841,7 +841,7 @@ packages:
       cheerio-select: 2.1.0
       dom-serializer: 2.0.0
       domhandler: 5.0.3
-      domutils: 4.1.2
+      domutils: 4.2.0
       encoding-sniffer: 0.2.1
       htmlparser2: 10.1.0
       parse5: 8.1.1
@@ -926,7 +926,7 @@ packages:
       boolbase: 1.0.0
       css-what: 8.1.0
       domhandler: 5.0.3
-      domutils: 4.1.2
+      domutils: 4.2.0
       nth-check: 2.1.1
     dev: true
 
@@ -1010,8 +1010,8 @@ packages:
     engines: {node: '>=20.19.0'}
     dependencies:
       domelementtype: 3.0.0
-      domhandler: 6.0.1
-      entities: 9.0.0
+      domhandler: 6.0.2
+      entities: 9.0.1
     dev: true
 
   /domelementtype@2.3.0:
@@ -1030,20 +1030,20 @@ packages:
       domelementtype: 2.3.0
     dev: true
 
-  /domhandler@6.0.1:
-    resolution: {integrity: sha512-gYzvtM72ZtxQO0T048kd6HWSbbGCNOUwcnfQ01cqIJ4X2IYKFFHZ5mKvrQETcFXxsRObZulDaKmy//R7TPtsBg==}
+  /domhandler@6.0.2:
+    resolution: {integrity: sha512-eLQaAZDHls4c867VNc6AVLVJA7gHrfPZ3luDgMcAMTcvIMKgurOc3C9RXK9iSIbpx++4S935zfbKklHRxu2YFQ==}
     engines: {node: '>=20.19.0'}
     dependencies:
       domelementtype: 3.0.0
     dev: true
 
-  /domutils@4.1.2:
-    resolution: {integrity: sha512-oSgrKh9KaGyxAsJSThQksmgAExC1H+pns6jiR63KYshmOIO96L5mt77RwcjsVT9SyRH/AyjLOVqORK49HQ+XAg==}
+  /domutils@4.2.0:
+    resolution: {integrity: sha512-Qn7nF7AvLmxdpows1a5QaFqXUxmOBalMx6zi/ieaDaef+ogJ/TCFxudPAdZSZEOVtGB19uDzwGqjNXfL9QObWg==}
     engines: {node: '>=20.19.0'}
     dependencies:
       dom-serializer: 3.2.0
       domelementtype: 3.0.0
-      domhandler: 6.0.1
+      domhandler: 6.0.2
     dev: true
 
   /dunder-proto@1.0.1:
@@ -1090,8 +1090,8 @@ packages:
     engines: {node: '>=20.19.0'}
     dev: true
 
-  /entities@9.0.0:
-    resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
+  /entities@9.0.1:
+    resolution: {integrity: sha512-YJs5PJ5WPR5MgMFhLzlhcNsLsL/x9jb3XX57cT6K8CrqsONOJO5kRF54EFpTf8lyPu4xco6xXstrxJscfMa+Ew==}
     engines: {node: '>=20.19.0'}
     dev: true
 
@@ -1362,7 +1362,7 @@ packages:
     dependencies:
       domelementtype: 2.3.0
       domhandler: 5.0.3
-      domutils: 4.1.2
+      domutils: 4.2.0
       entities: 7.0.1
     dev: true
 
@@ -1789,7 +1789,7 @@ packages:
   /parse5@8.1.1:
     resolution: {integrity: sha512-EcR/6WDcU7b2N3vQSxKALCk9lXGtUMQxXio008OEMBE0kavu/7JLfBEeFPzi43nMqVDSbEn3QCK+BMCc9zO//w==}
     dependencies:
-      entities: 9.0.0
+      entities: 9.0.1
     dev: true
 
   /path-key@3.1.1:
