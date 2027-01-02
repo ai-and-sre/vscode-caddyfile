@@ -1306,7 +1306,7 @@ packages:
     engines: {node: 20 || >=22}
     dependencies:
       minimatch: 11.0.33
-      path-scurry: 4.1.8
+      path-scurry: 4.1.9
     dev: true
 
   /globby@11.1.0:
@@ -1797,8 +1797,8 @@ packages:
     engines: {node: '>=8'}
     dev: true
 
-  /path-scurry@4.1.8:
-    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
+  /path-scurry@4.1.9:
+    resolution: {integrity: sha512-pJ4iNaYyn+CeGIeFbZHVjcttyA6N2KHCjLmSiJMrjGW5HsPRzuGVc0uakb3qtDiODmzxcK4S7i7V3+kLtbuTWw==}
     engines: {node: 20 || >=22}
     dev: true
 
